@@ -16,7 +16,7 @@ Software Development • System Design • AI
 * 🏗 Designing modular and scalable software architectures
 * ⚡ Building Real-Time systems with multithreaded processing
 * 🐳 Working with Python, Docker and Linux environments
-* 📫 Reach me at: [LinkedIn](https://www.linkedin.com/in/talifruman/) | [Email](mailto:tali.fruman.27@gmail.com)
+* 📫 Reach me at: [LinkedIn](https://www.linkedin.com/in/talifruman/) 
 
 ---
 
